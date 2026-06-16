@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Tic Tac Toe AI</h1>
+
+        <div class="mode-selection">
+            <button onclick="setMode('player')">
+                2 Players
+            </button>
+
+            <button onclick="setMode('computer')">
+                Play vs Computer
+            </button>
+        </div>
+
+        <div id="status">
+            Player X's Turn
+        </div>
+
+        <div class="scoreboard">
+
+            <div class="score-card">
+                <h3>Player X</h3>
+                <span id="xScore">0</span>
+            </div>
+
+            <div class="score-card">
+                <h3>Draws</h3>
+                <span id="drawScore">0</span>
+            </div>
+
+            <div class="score-card">
+                <h3>Player O</h3>
+                <span id="oScore">0</span>
+            </div>
+
+        </div>
+
+        <div class="board">
+
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+
+        </div>
+
+        <button onclick="restartGame()">
+            New Game
+        </button>
+
+    </div>
+
+    <script src="{{ url_for('static',
+    filename='script.js') }}"></script>
+
+</body>
+</html>
